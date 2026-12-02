@@ -4,7 +4,7 @@ import PdfViewer from './components/PdfViewer.jsx'
 import ChatPanel from './components/ChatPanel.jsx'
 import './App.css'
 
-const API_BASE = 'http://localhost:8000'
+const API_BASE = ''
 
 export default function App() {
   // pdfFile: local object URL for pdfjs rendering
